@@ -1,7 +1,7 @@
 # Financial-Sales-Performance
 Interactive 2-page Power BI financial dashboard and executive stakeholder presentation analysing 2013–2014 sales, profit margins, and discount performance.
 
-# Task 3: Dashboard Design — Global Financial & Sales Performance (2013–2014)
+# Dashboard Design — Global Financial & Sales Performance (2013–2014)
 
 ## Overview
 Interactive multi-page **Power BI Desktop** dashboard and executive stakeholder presentation built using the **Financial Sample** dataset (`700` records across `5` countries, `5` customer segments, and `6` product lines from `2013–2014`).
